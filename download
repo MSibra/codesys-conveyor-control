@@ -1,0 +1,7 @@
+* text=auto
+*.java text eol=lf
+*.py text eol=lf
+*.st text eol=lf
+*.md text eol=lf
+*.ino text eol=lf
+*.png binary
